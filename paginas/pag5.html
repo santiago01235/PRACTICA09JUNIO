@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="GABRIEL SANTIAGO PAZ BLANCO">
+    <title>CLIMA</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>DRACONICFROST</h1>
+    </header>
+
+    <section class="NAV">
+        <nav>
+                <div class="caja"><a href="../index.html">INICIO</a></div>
+                <div class="caja"><a href="../paginas/pag2.html">ARTE CSS</a></div>
+                <div class="caja"><a href="../paginas/pag3.html">FORMULARIO</a></div>
+                <div class="caja"><a href="../paginas/pag4.html">CONVERSOR DE BASES</a></div>
+                <div class="caja"><a href="#">CLIMA</a></div>
+        </nav>
+    </section>
+    <div class="clima">
+        <h5> CONSULTA EL CLIMA</h5>
+       <form>
+        <input type="text" id="ciudad" placeholder="Nombre de la ciudad">
+        <button type="button" onclick="obtenerClima()">Consultar</button>
+       </form>
+    </div>
+    <div id="resultado"></div>
+
+    <script src="../js/script.js"></script>
+    <footer>
+        <p>&copy; 2026 by DraconicFrost. Desarrollado por Gabriel Santiago Paz Blanco</p>
+    </footer>
+</body>
+</html>

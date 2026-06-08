@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="GABRIEL SANTIAGO PAZ BLANCO">
+    <title>FORMULARIO</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>DRACONICFROST</h1>
+    </header>
+
+    <section class="NAV">
+        <nav>
+                <div class="caja"><a href="../index.html">INICIO</a></div>
+                <div class="caja"><a href="../paginas/pag2.html">ARTE CSS</a></div>
+                <div class="caja"><a href="#">FORMULARIO</a></div>
+                <div class="caja"><a href="../paginas/pag4.html">CONVERSOR DE BASES</a></div>
+                <div class="caja"><a href="../paginas/pag5.html">CLIMA</a></div>
+        </nav>
+    </section>
+
+    <div class="formulario"><h3>FORMULARIO DE CONTACTO</h3>
+
+        <form>
+
+            <label>Nombre:</label><br>
+            <input type="text" id="nombre"><br><br>
+
+            <label>Correo:</label><br>
+            <input type="email" id="correo"><br><br>
+
+            <label>Mensaje:</label><br>
+            <textarea id="mensaje"></textarea><br><br>
+
+            <button type="button" onclick="validar()">
+                ENVIAR
+            </button>
+
+        </form>
+
+        <p id="resultado"></p>
+    </div>
+    <footer>
+        <p>&copy; 2026 by DraconicFrost. Desarrollado por Gabriel Santiago Paz Blanco</p>
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+</html>

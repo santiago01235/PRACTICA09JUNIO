@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="GABRIEL SANTIAGO PAZ BLANCO">
+    <title>CONVERSOR DE BASES</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <h1>DRACONICFROST</h1>
+    </header>
+
+    <section class="NAV">
+        <nav>
+                <div class="caja"><a href="../index.html">INICIO</a></div>
+                <div class="caja"><a href="../paginas/pag2.html">ARTE CSS</a></div>
+                <div class="caja"><a href="../paginas/pag3.html">FORMULARIO</a></div>
+                <div class="caja"><a href="#">CONVERSOR DE BASES</a></div>
+                <div class="caja"><a href="../paginas/pag5.html">CLIMA</a></div>
+        </nav>
+    </section>
+    <div class="conversor">
+
+        <h2>CONVERSOR DE BASES</h2>
+
+        <label>Base Origen:</label><br>
+        <input type="number" id="origen"><br><br>
+
+        <label>Número:</label><br>
+        <input type="text" id="numero"><br><br>
+
+        <label>Base Destino:</label><br>
+        <input type="number" id="destino"><br><br>
+
+        <button onclick="convertir()">
+            CONVERTIR
+        </button>
+
+        <p id="resultado"></p>
+
+    </div>
+     <footer>
+        <p>&copy; 2026 by DraconicFrost. Desarrollado por Gabriel Santiago Paz Blanco</p>
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+</html>
